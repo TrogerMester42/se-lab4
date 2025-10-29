@@ -1,3 +1,3 @@
-# Create a ship with stocked torpedo stores that never fail
-GT4500,10,0,10,0
-TORPEDO,SINGLE  # should have fired from the primary store
+# az 1. torpedo storeban 1 torpedo van, a 2.ban 0 torpedo van, es mindket torpedo store success rateje 100%
+GT4500,1,0,0,0
+TORPEDO,SINGLE  # elso lovesre az elso szamu torpedo storebol tuzelunk -> SUCCESS

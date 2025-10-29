@@ -1,0 +1,3 @@
+# az 1. torpedo storeban 0 torpedo van, a 2.ban 1 torpedo van, es mindket torpedo store success rateje 100%
+GT4500,0,0,1,0
+TORPEDO,ALL  # hogyha legalabb az egyik torpedo store sikeresen kilovodott akkor -> SUCCESS
