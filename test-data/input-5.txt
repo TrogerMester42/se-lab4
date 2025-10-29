@@ -1,0 +1,4 @@
+# az 1. torpedo storeban 1 torpedo van, a 2.ban 0 torpedo van, es mindket torpedo store success rateje 100%
+GT4500,1,0,0,0
+TORPEDO,SINGLE  # elso storebol tuzelunk -> SUCCESS
+TORPEDO,SINGLE  # hogyha az elso loves utan a masodik empty es az elso is empty akkor -> FAIL
